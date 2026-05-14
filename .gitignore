@@ -1,0 +1,24 @@
+# Compiled Java files
+*.class
+*.jar
+*.war
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-workspace
+.DS_Store
+
+# Build
+target/
+out/
+build/
+
+# Runtime
+*.log
